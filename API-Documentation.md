@@ -11,4 +11,8 @@ Included in the repository is a minified CSS file with the minimum styles necess
 
 # API Options
 ## **snapOffset**
-*type: number*
+*Type: Number*
+snapOffset represents a number, in **pixels** that you would like to adjust the alignment of items by. In this example, a snapOffset of 15 shifts the snap 15px to the right:
+```javascript
+$('carousel-container').weberCarousel({offsetSnap: 15});
+```
