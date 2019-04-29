@@ -11,8 +11,7 @@ Included in the repository is a minified CSS file with the minimum styles necess
 
 # API Options
 ## snapOffset
-*Type: Number*
-*Default: 0*
+*Type: Number* | *Default: 0*
 
 snapOffset represents a number, in **pixels** that you would like to adjust the alignment of items by. In this example, a snapOffset of 15 shifts the snap 15px to the right:
 ```javascript
@@ -21,7 +20,42 @@ $('carousel-container').weberCarousel({offsetSnap: 15});
 > ADD IMAGE REPRESENTATION
 
 ## snapAlignment
-*Type: String* enums => ['left', 'right', 'center']
-*Default: 'left'*
+*Type: String - enums => ['left', 'right', 'center']* | *Default: 'left'*
 
 snapAlignment's value sets the child items snapping behavior. 'left' snaps children to the left edge of the carousel container, 'right' to the right, and 'center' centers the child element.
+
+## snapLeeway
+*Type: Number* | *Default: 5*
+
+When the carousel is scrolled manually, snapLeeway dictates the margin of difference **in pixels** needed for an alignment to occur. If an element's boundary falls within snapLeeway's value from where it is supposed to align, Scroll Carousel does not attempt to align it further.
+
+## preventEdgeSnapping
+*Type: Boolean* | *Default: true*
+
+preventEdgeSnapping disables snap alignment at the very end or beginning of a carousel. This is useful because at some widths, the first and last items of the carousel become obscured after alignment occurs.
+
+## buttonType
+*Type: String - enums => ['arrows', 'indicators']* | *Default: 'arrows'*
+
+Scroll Carousel generates navigation buttons to assist viewing it's contents. By default, 'arrows' creates 'Prev' and 'Next' buttons that progress or regress through the contents. 'indicators' creates a button for each item of the carousel that represents which item is currently focused and allows you to jump directly to specific items.
+> ADD EXAMPLE AND IMAGE REPRESENTATION
+
+## fadeObscured (WIP)
+*Type: Boolean* | *Default: false*
+
+fadeObscured generates a slightly opaque overlay on top of items that are partially in view but not focused.
+
+## fadeOpacity (WIP)
+*Type: Number - range => [0, 0.1, 0.2... 1]* | *Default: 0.5*
+
+This option allows you to set the opacity of the overlay created by fadeObscured, if you have it enabled.
+
+## animationLength
+*Type: Number - milliseconds* | *Default: 250*
+
+animationLength sets the snap animation timing using milliseconds. The default, 250ms, is equivalent to 0.25 seconds.
+
+## debounce
+*Type: Number - milliseconds* | *Default: 200*
+
+Scroll Carousel's snap alignment is by default debounced to ensure a smooth user experience. The debounce option allows you to adjust how long of a delay you'd like before the debounced alignment function is called.
