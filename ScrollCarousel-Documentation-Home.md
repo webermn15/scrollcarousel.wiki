@@ -1,3 +1,5 @@
 # Getting started
 ### Setting up the plugin
-The `lib/build` directory contains pre-minified Javascript and CSS files. Clone or download the repository to extract these files and import them into your project.
+The `lib` directory contains the source files and the `build` directory, where pre-minified Javascript and CSS files reside. Clone or download the repository to extract these files and import them into your project. 
+
+In the `example` directory, the css/js source files are by default the minified files from `lib/build`. If you make changes to the sass or javascript files locally and would like to test them, you will need [Gulp 4](https://gulpjs.com) installed. Run `gulp` to compile your changes to the build folder or `gulp watch` to continuously update the minified files in the `build` folder.
