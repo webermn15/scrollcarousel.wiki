@@ -18,7 +18,10 @@ Your HTML should look something like this:
 * The inner, light blue box is the carousel itself. In your Javascript file, this is the element you will call the `scrollCarousel()` initialization method on. This element is intended to **overflow** the container element with `overflow: scroll`; if Javascript is enabled, the horizontal scrollbar is removed as well, to allow for easy navigation of the carousel items.
 * Each light pink box is a carousel item. When the carousel is scrolled, the plugin calculates which item is nearest to the alignment point and fires the alignment function (after a set debounce period) to snap the closest child into alignment with the carousel.
 
-Once you have imported the plugin into your project, just call the initialization method `scrollCarousel()` on the ***parent element of the individual items of your carousel***. 
+Once you have imported the plugin into your project, just call the initialization method `scrollCarousel()` on the **parent element of the individual items of your carousel**. Using the example above:
+```javascript
+$('.carousel').scrollCarousel();
+```
 
 You may pass options via an object in the init method, like `weberCarousel({option: 'value'});` or as the `data-carousel` data attribute on the carousel parent element.
 
