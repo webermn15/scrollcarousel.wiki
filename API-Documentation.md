@@ -1,6 +1,14 @@
-# ScrollCarousel is designed to work out of the box for simple & accessible horizontal carousel designs.
-### How to use this plugin
-Once you have imported the plugin into your project, just call the initialization method `weberCarousel()` on the ***parent element of the individual items of your carousel***. 
+# ScrollCarousel is an out-of-the-box accessible & responsive horizontal carousel.
+### Philosophy
+Carousels suck! See: [ShouldIUseACarousel.com](http://shouldiuseacarousel.com/). Sometimes, though, you've no choice but to implement one. So, Scroll Carousel tries to create a carousel with as much native accessibility as possible by doing as much of the job as possible with HTML & CSS. Rather than being a necessity, the Javascript in this plugin adds convenience to the carousel.
+
+### How it works
+Your HTML should look something like this:
+* The blue outer box is the container element for the carousel and should be **the direct and only parent.** It exists to restrict the maximum width of the carousel and as a `position: relative` anchor point for the absolutely positioned buttons that are generated.
+* The inner, light blue box is the carousel itself. In your Javascript file, this is the element you will call the `scrollCarousel()` initialization method on. This element is intended to **overflow** the container element with `overflow: scroll`; if Javascript is enabled, the horizontal scrollbar is removed as well, to allow for easy navigation of the carousel items.
+* Each light pink box is a carousel item. When the carousel is scrolled, the plugin calculates which item is nearest to the alignment point and fires the alignment function (after a set debounce period) to snap the closest child into alignment with the carousel.
+
+Once you have imported the plugin into your project, just call the initialization method `scrollCarousel()` on the ***parent element of the individual items of your carousel***. 
 
 You may pass options via an object in the init method, like `weberCarousel({option: 'value'});` or as the `data-carousel` data attribute on the carousel parent element.
 
