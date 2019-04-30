@@ -6,11 +6,11 @@ Carousels suck! See: [ShouldIUseACarousel.com](http://shouldiuseacarousel.com/).
 Your HTML should look something like this:
 ```html
 <div class="container">
-  <div class="carousel">
-    <div class="item"></div>
-    <div class="item"></div>
-    <div class="item"></div>
-  </div>
+  <ul class="carousel">
+    <li class="item"></li>
+    <li class="item"></li>
+    <li class="item"></li>
+  </ul>
 </div>
 ```
 ![Carousel Structure](https://github.com/webermn15/scrollcarousel/blob/master/dev/wiki/html_structure.png)
