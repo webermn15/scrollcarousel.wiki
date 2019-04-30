@@ -31,7 +31,7 @@ Included in the repository is a minified CSS file with the minimum styles necess
 > As of now you need to manually added the appropriate classes to your HTML elements, but soon it will dynamically add the appropriate classes once it is instantiated on the correct element. I also have plans to allow dynamic class naming of the generated arrows/indicators buttons so you can easily style the buttons to your liking.
 
 # API Options
-## snapOffset
+## snapOffset (WIP)
 *Type: Number* | *Default: 0*
 
 snapOffset represents a number, in **pixels** that you would like to adjust the alignment of items by. In this example, a snapOffset of 15 shifts the snap 15px to the right:
@@ -45,7 +45,7 @@ $('carousel-container').weberCarousel({offsetSnap: 15});
 
 snapAlignment's value sets the child items snapping behavior. 'left' snaps children to the left edge of the carousel container, 'right' to the right, and 'center' centers the child element.
 
-## snapLeeway (WIP)
+## snapLeeway
 *Type: Number* | *Default: 5*
 
 When the carousel is scrolled manually, snapLeeway dictates the margin of difference **in pixels** needed for an alignment to occur. If an element's boundary falls within snapLeeway's value from where it is supposed to align, Scroll Carousel does not attempt to align it further.
