@@ -24,7 +24,7 @@ $('carousel-container').weberCarousel({offsetSnap: 15});
 
 snapAlignment's value sets the child items snapping behavior. 'left' snaps children to the left edge of the carousel container, 'right' to the right, and 'center' centers the child element.
 
-## snapLeeway
+## snapLeeway (WIP)
 *Type: Number* | *Default: 5*
 
 When the carousel is scrolled manually, snapLeeway dictates the margin of difference **in pixels** needed for an alignment to occur. If an element's boundary falls within snapLeeway's value from where it is supposed to align, Scroll Carousel does not attempt to align it further.
