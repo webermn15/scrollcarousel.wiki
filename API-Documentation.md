@@ -1,6 +1,6 @@
 # ScrollCarousel is an out-of-the-box accessible & responsive horizontal carousel.
 ### Philosophy
-Carousels suck! See: [ShouldIUseACarousel.com](http://shouldiuseacarousel.com/). Sometimes, though, you've no choice but to implement one. So, Scroll Carousel tries to create a carousel with as much native accessibility as possible by doing as much of the job as possible with HTML & CSS. Rather than being a necessity, the Javascript in this plugin adds convenience to the carousel.
+Carousels suck! See: [ShouldIUseACarousel.com](http://shouldiuseacarousel.com/). Sometimes, though, you've no choice but to implement one. So, Scroll Carousel is an attempt to create a carousel with as much native accessibility as possible by doing much of the job with HTML & CSS. Rather than being a necessity, the Javascript in this plugin adds convenience to the carousel.
 
 ### How it works
 Your HTML should look something like this:
