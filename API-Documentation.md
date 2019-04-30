@@ -23,7 +23,7 @@ Once you have imported the plugin into your project, just call the initializatio
 $('.carousel').scrollCarousel();
 ```
 
-You may pass options via an object in the init method, like `weberCarousel({option: 'value'});` or as the `data-carousel` data attribute on the carousel parent element.
+You may pass options via an object in the init method, like `weberCarousel({option: 'value'});` or as a `data-carousel` data attribute on the carousel parent element.
 
 ### Styling
 Included in the repository is a minified CSS file with the minimum styles necessary for Scroll Carousel. 
