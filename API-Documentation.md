@@ -62,6 +62,7 @@ When the carousel is scrolled manually, snapLeeway dictates the margin of differ
 *Type: Boolean* | *Default: true*
 
 preventEdgeSnapping disables snap alignment at the very end or beginning of a carousel. This is useful because at some widths, the first and last items of the carousel become obscured after alignment occurs.
+> ADD IMAGE REPRESENTATION
 
 ## buttonType
 *Type: String - enums => ['arrows', 'indicators']* | *Default: 'arrows'*
