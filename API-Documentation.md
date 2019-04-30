@@ -36,7 +36,7 @@ scrollCarousel({option: 'value'});
 ```
 or as a `data-carousel` data attribute on the carousel parent element.
 ```html
-<div class="carousel" data-carousel="{'option': 'value'}"
+<div class="carousel" data-carousel="{'option': 'value'}"></div>
 ```
 ## snapOffset (WIP)
 *Type: Number* | *Default: 0*
