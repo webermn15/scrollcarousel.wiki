@@ -30,11 +30,11 @@ Included in the repository is a minified CSS file with the minimum styles necess
 > As of now you need to manually added the appropriate classes to your HTML elements, but soon it will dynamically add the appropriate classes once it is instantiated on the correct element. I also have plans to allow dynamic class naming of the generated arrows/indicators buttons so you can easily style the buttons to your liking.
 
 # API Options
-You may pass options via an object in the init method, like 
+You may pass options via an object in the init method, like, using the example above,
 ```javascript
-scrollCarousel({option: 'value'});
+$('.carousel').scrollCarousel({option: 'value'});
 ```
-or as a `data-carousel` data attribute on the carousel parent element.
+or as a `data-carousel` data attribute on the carousel element.
 ```html
 <div class="carousel" data-carousel="{'option': 'value'}"></div>
 ```
