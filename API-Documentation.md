@@ -32,7 +32,7 @@ Included in the repository is a minified CSS file with the minimum styles necess
 # API Options
 You may pass options via an object in the init method, like 
 ```javascript
-weberCarousel({option: 'value'});
+scrollCarousel({option: 'value'});
 ```
 or as a `data-carousel` data attribute on the carousel parent element.
 ```html
@@ -43,7 +43,7 @@ or as a `data-carousel` data attribute on the carousel parent element.
 
 snapOffset represents a number, in **pixels** that you would like to adjust the alignment of items by. In this example, a snapOffset of 15 shifts the snap 15px to the right:
 ```javascript
-$('carousel').weberCarousel({offsetSnap: 15});
+$('carousel').scrollCarousel({offsetSnap: 15});
 ```
 > ADD IMAGE REPRESENTATION
 
