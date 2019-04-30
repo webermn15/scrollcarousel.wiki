@@ -41,7 +41,7 @@ or as a `data-carousel` data attribute on the carousel element.
 ## snapOffset (WIP)
 *Type: Number* | *Default: 0*
 
-snapOffset represents a number, in **pixels** that you would like to adjust the alignment of items by. In this example, a snapOffset of 15 shifts the snap 15px to the right:
+snapOffset represents a number, in **pixels** that you would like to adjust the positioning of items by. In this example, a snapOffset of 15 shifts the alignment point 15px to the right. Were it set to -15, it would shift the alignment point 15px to the left.
 ```javascript
 $('carousel').scrollCarousel({offsetSnap: 15});
 ```
@@ -51,6 +51,7 @@ $('carousel').scrollCarousel({offsetSnap: 15});
 *Type: String - enums => ['left', 'right', 'center']* | *Default: 'left'*
 
 snapAlignment's value sets the child items snapping behavior. 'left' snaps children to the left edge of the carousel container, 'right' to the right, and 'center' centers the child element.
+> ADD IMAGE REPRESENTATION
 
 ## snapLeeway
 *Type: Number* | *Default: 5*
@@ -81,7 +82,12 @@ This option allows you to set the opacity of the overlay created by fadeObscured
 ## animationLength
 *Type: Number - milliseconds* | *Default: 250*
 
-animationLength sets the snap animation timing using milliseconds. The default, 250ms, is equivalent to 0.25 seconds.
+animationLength sets the snap animation timing using milliseconds.
+
+## disableAnimation (Not yet implemented)
+*Type: Boolean* | *Default: false*
+
+If you would like to disable the animation & snap the scroll into position immediately following the debounce period, set this value to true.
 
 ## debounce
 *Type: Number - milliseconds* | *Default: 200*
