@@ -23,7 +23,6 @@ Once you have imported the plugin into your project, just call the initializatio
 $('.carousel').scrollCarousel();
 ```
 
-You may pass options via an object in the init method, like `weberCarousel({option: 'value'});` or as a `data-carousel` data attribute on the carousel parent element.
 
 ### Styling
 Included in the repository is a minified CSS file with the minimum styles necessary for Scroll Carousel. 
@@ -31,6 +30,14 @@ Included in the repository is a minified CSS file with the minimum styles necess
 > As of now you need to manually added the appropriate classes to your HTML elements, but soon it will dynamically add the appropriate classes once it is instantiated on the correct element. I also have plans to allow dynamic class naming of the generated arrows/indicators buttons so you can easily style the buttons to your liking.
 
 # API Options
+You may pass options via an object in the init method, like 
+```javascript
+weberCarousel({option: 'value'});
+```
+or as a `data-carousel` data attribute on the carousel parent element.
+```html
+<div class="carousel" data-carousel="{'option': 'value'}"
+```
 ## snapOffset (WIP)
 *Type: Number* | *Default: 0*
 
