@@ -13,7 +13,7 @@ Your HTML should look something like this:
   </div>
 </div>
 ```
-![Carousel Structure](https://github.com/webermn15/scrollcarousel/blob/master/dev/wiki/html-structure.png)
+![Carousel Structure](https://github.com/webermn15/scrollcarousel/blob/master/dev/wiki/html_structure.png)
 * The blue outer box is the container element for the carousel and should be **the direct and only parent.** It exists to restrict the maximum width of the carousel and as a `position: relative` anchor point for the absolutely positioned buttons that are generated.
 * The inner, light blue box is the carousel itself. In your Javascript file, this is the element you will call the `scrollCarousel()` initialization method on. This element is intended to **overflow** the container element with `overflow-x: scroll`; if Javascript is enabled, the horizontal scrollbar is removed as well, to allow for easy navigation of the carousel items.
 * Each light pink box is a carousel item. When the carousel is scrolled, the plugin calculates which item is nearest to the alignment point and fires the alignment function (after a set debounce period) to snap the closest child into alignment with the carousel.
