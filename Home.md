@@ -12,7 +12,7 @@ The `example.html` file in the `dev` directory uses the minified css/js source f
 
 ### Bugs
 #### overflow-x: scroll; right padding issue
-[As documented here.] When you want to create space around the carousel items, the padding/margin will not create the space at the end of the overflowed carousel element. I am using the :after pseudoelement fix from the afore-linked article in my example files in this repository.
+[As documented here.](https://blog.alexandergottlieb.com/overflow-scroll-and-the-right-padding-problem-a-css-only-solution-6d442915b3f4) When you want to create space around the carousel items, the padding/margin will not create the space at the end of the overflowed carousel element. I am using the :after pseudoelement fix from the afore-linked article in my example files in this repository.
 
 More to come
 
