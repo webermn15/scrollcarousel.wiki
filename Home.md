@@ -11,7 +11,10 @@ The `example.html` file in the `dev` directory uses the minified css/js source f
 * Run `gulp watch` to continuously update the minified files in the `build` folder any time you make a change.
 
 ### Bugs
-To come
+#### overflow-x: scroll; right padding issue
+[As documented here.] When you want to create space around the carousel items, the padding/margin will not create the space at the end of the overflowed carousel element. I am using the :after pseudoelement fix from the afore-linked article in my example files in this repository.
+
+More to come
 
 ### Contributing
 To come
