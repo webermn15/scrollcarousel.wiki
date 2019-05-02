@@ -70,6 +70,11 @@ preventEdgeSnapping disables snap alignment at the very end or beginning of a ca
 Scroll Carousel generates navigation buttons to assist viewing it's contents. By default, 'arrows' creates 'Prev' and 'Next' buttons that progress or regress through the contents. 'indicators' creates a button for each item of the carousel that represents which item is currently focused and allows you to jump directly to specific items.
 > ADD EXAMPLE AND IMAGE REPRESENTATION
 
+## showIndicatorNumbers
+*Type: Boolean* | *Default: false*
+
+When using indicator buttons, you may optionally enable the buttons to display which number slide each button represents.
+
 ## fadeObscured (WIP)
 *Type: Boolean* | *Default: false*
 
@@ -85,7 +90,7 @@ This option allows you to set the opacity of the overlay created by fadeObscured
 
 animationLength sets the snap animation timing using milliseconds.
 
-## disableAnimation (Not yet implemented)
+## disableAnimation
 *Type: Boolean* | *Default: false*
 
 If you would like to disable the animation & snap the scroll into position immediately following the debounce period, set this value to true.
